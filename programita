@@ -1,0 +1,6 @@
+int numero;
+if (numero > 0){
+	System.out.println("Es positivo");
+}else if{
+	System.out.println("Es negativo");
+}
